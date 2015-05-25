@@ -5,4 +5,4 @@ $ sudo port install py27-matplotlib py27-matplotlib-basemap py27-ipython
 $ sudo sudo port select --set ipython ipython27
 ```
 
-The RMTK must be in the `PYTHONPATH`
+The RMTK must be in the `PYTHONPATH`.
