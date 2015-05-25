@@ -1,4 +1,4 @@
-After you have followed steps to install the OpenQuake Risklib you need some more dependencies to run the RMTK:
+After you have followed steps to install the [OpenQuake Risklib](https://github.com/gem/oq-risklib/wiki/Installing-on-Mac) you need some more dependencies to run the RMTK:
 
 ```bash
 $ sudo port install py27-matplotlib py27-matplotlib-basemap py27-ipython
