@@ -1,3 +1,3 @@
 The Risk Modeller's Toolkit (RMTK) is a software suite for creating the input models required for running seismic risk calculations using the OpenQuake-engine. The RMTK implements several state-of-the-art methods for deriving robust analytical seismic fragility and vulnerability functions for single structures or building classes. The RMTK also provides interactive tools for post-processing and visualising different results from OpenQuake seismic risk calculations, such as loss exceedance curves, collapse maps, damage distribution, and loss maps.
 
-This wiki is intended to supplement the user manual by providing information on the more technical aspects of the RMTK.
+This wiki is intended to supplement the [user manual](https://github.com/GEMScienceTools/rmtk/raw/master/rmtk-docs.pdf) by providing information on the more technical aspects of the RMTK.
